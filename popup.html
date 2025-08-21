@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 300px;
+      padding: 15px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #212121;
+      color: white;
+      margin: 0;
+    }
+    
+    h1 {
+      font-size: 18px;
+      margin: 0 0 15px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .status {
+      background: rgba(255,255,255,0.1);
+      padding: 10px;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      font-size: 12px;
+    }
+    
+    .status-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 5px;
+    }
+    
+    .status-value {
+      color: #ffeb3b;
+      font-weight: bold;
+    }
+    
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    
+    button {
+      background: #2196F3;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 12px;
+      transition: background 0.2s;
+    }
+    
+    button:hover {
+      background: #1976d2;
+    }
+    
+    .secondary {
+      background: rgba(255,255,255,0.1);
+    }
+    
+    .secondary:hover {
+      background: rgba(255,255,255,0.2);
+    }
+    
+    .footer {
+      margin-top: 15px;
+      padding-top: 15px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      font-size: 11px;
+      text-align: center;
+      opacity: 0.6;
+    }
+    
+    a {
+      color: #2196F3;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>🚀 Bad Page v2.0</h1>
+  
+  <div class="status">
+    <div class="status-row">
+      <span>Status:</span>
+      <span class="status-value">Active</span>
+    </div>
+    <div class="status-row">
+      <span>Issues Found:</span>
+      <span class="status-value" id="issue-count">0</span>
+    </div>
+    <div class="status-row">
+      <span>Performance Score:</span>
+      <span class="status-value" id="perf-score">—</span>
+    </div>
+  </div>
+  
+  <div class="actions">
+    <button id="analyze-btn">🔍 Re-analyze Page</button>
+    <button id="toggle-overlays" class="secondary">👁 Toggle Overlays</button>
+    <button id="export-btn" class="secondary">💾 Export Report</button>
+    <button id="settings-btn" class="secondary">⚙️ Settings</button>
+  </div>
+  
+  <div class="footer">
+    Performance Visualizer for Chrome<br>
+    <a href="https://github.com/yourusername/bad-page" target="_blank">Documentation</a>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

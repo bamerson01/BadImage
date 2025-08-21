@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "Bad Page - Performance Visualizer",
+  "version": "2.0.0",
+  "description": "Turn Lighthouse audits into visual, interactive annotations directly on any webpage",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "bad_page_icon_48x48.png"
+    }
+  },
+  "icons": {
+    "48": "bad_page_icon_48x48.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "styles.css",
+        "icons/*"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}
